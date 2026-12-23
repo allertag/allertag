@@ -35,6 +35,8 @@ A one-tap home screen widget for daily allergy immunotherapy tablets (SLIT): put
 
 Allertag is a reminder and diary. It is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Ask your doctor or another healthcare professional for medical advice. The app does not replace them or the package leaflet.
 
+Allertag is free. If it helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/allertag). No account needed, and it unlocks nothing.
+
 [Privacy policy](https://allertag.github.io/) · Contact: allertag.app@gmail.com
 
 ---
@@ -73,5 +75,7 @@ Ein Widget für die tägliche Tablette zur Allergie-Immuntherapie (SLIT): Tablet
 ## Wichtig
 
 Allertag ist eine Erinnerung und ein Tagebuch. Die App ist kein Medizinprodukt und dient nicht der Diagnose, Behandlung, Heilung oder Vorbeugung von Krankheiten. Für medizinischen Rat wende dich an deine Ärztin, deinen Arzt oder anderes medizinisches Fachpersonal. Die App ersetzt weder sie noch die Packungsbeilage.
+
+Allertag ist kostenlos. Wenn dir die App hilft, kannst du mir [auf Ko-fi einen Kaffee spendieren](https://ko-fi.com/allertag). Du brauchst dafür kein Konto, und es schaltet nichts frei.
 
 [Datenschutzerklärung](https://allertag.github.io/de.html) · Kontakt: allertag.app@gmail.com
