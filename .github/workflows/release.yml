@@ -1,0 +1,14 @@
+name: Release
+on:
+  push:
+    branches: [release]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release create "$(cat tag.txt)" allertag.apk update.txt --target main --title "$(cat title.txt)" --notes-file notes.md --latest
+        env:
+          GH_TOKEN: ${{ github.token }}
